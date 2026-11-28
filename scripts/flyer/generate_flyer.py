@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Generate an Oxidar.org event flyer in the house style.
 
-Reads a JSON description of the event and renders a 1728x2304 poster
-matching the existing flyers (raytracing, DebConf 26, criptografia-webapps):
-paper-white canvas, Rust orange accents, rounded cards, QR to registration.
+Reads a JSON description of the event and renders a 1728x1728 square poster -
+the 1:1 aspect Luma uses for event covers, so the same image serves the post
+and the registration page. House style as on the earlier portrait flyers
+(raytracing, DebConf 26, criptografia-webapps): paper-white canvas, Rust
+orange accents, rounded cards, QR to registration.
 
     python scripts/flyer/generate_flyer.py events/my-event.json
 
@@ -32,7 +34,7 @@ FONT_DIR = HERE / '.fonts'
 
 # --- canvas -----------------------------------------------------------------
 SS = 2                      # supersampling factor
-W, H = 1728, 2304
+W, H = 1728, 1728            # square: matches Luma event covers
 M = 104                     # page margin
 CW = W - 2 * M
 
@@ -63,15 +65,21 @@ STRIPE_H = 34
 CREDIT_H = 118
 FOOT_H = 236
 CONTACT_LINE_H = 56         # one-line contacts strip, used when there are two QRs
-DIVIDER_Y = 664
+DIVIDER_Y = 500
+COL_GAP = 30                # between talk cards, which sit side by side
+INFO_TEXT_X = 116           # info cell: text offset from the cell's left edge
 
 # Tried in order; the first that fits the page wins. The first entry is the
-# reference density used by the published flyers - do not reorder it.
+# reference density - do not reorder it.
 DENSITIES = [
-    {'pad': 46, 'tile': 104, 'title': 54, 'lead': 64, 'row_h': 106, 'gap': 44},
-    {'pad': 42, 'tile': 98, 'title': 50, 'lead': 59, 'row_h': 99, 'gap': 38},
-    {'pad': 36, 'tile': 90, 'title': 46, 'lead': 55, 'row_h': 92, 'gap': 33},
-    {'pad': 32, 'tile': 82, 'title': 43, 'lead': 51, 'row_h': 86, 'gap': 28},
+    {'pad': 36, 'tile': 72, 'title': 46, 'lead': 54, 'speaker': 32, 'topic': 28,
+     'strong': 38, 'weak': 31, 'gap': 40},
+    {'pad': 32, 'tile': 66, 'title': 43, 'lead': 50, 'speaker': 31, 'topic': 27,
+     'strong': 36, 'weak': 30, 'gap': 34},
+    {'pad': 28, 'tile': 60, 'title': 40, 'lead': 47, 'speaker': 30, 'topic': 26,
+     'strong': 34, 'weak': 29, 'gap': 30},
+    {'pad': 26, 'tile': 56, 'title': 37, 'lead': 44, 'speaker': 29, 'topic': 25,
+     'strong': 33, 'weak': 28, 'gap': 26},
 ]
 
 
@@ -292,112 +300,131 @@ class Flyer:
     def draw_header(self):
         for row in range(4):
             for col in range(5):
-                x, y = M + col * 26, 110 + row * 26
+                x, y = M + col * 26, 84 + row * 26
                 t = (row + col) / 7.0
                 fade = tuple(int(c + (p - c) * t * 0.72) for c, p in zip(ORANGE, PAPER))
                 self.ellipse([x, y, x + 13, y + 13], fill=fade)
-        self.paste(self.asset('scripts/flyer/assets/rust-mark.png'), 104, (W - M, 104),
+        self.paste(self.asset('scripts/flyer/assets/rust-mark.png'), 96, (W - M, 80),
                    anchor='rt')
-        self.paste(self.asset('assets/images/logo-text.png'), 480, (W / 2, 206),
+        self.paste(self.asset('assets/images/logo-text.png'), 400, (W / 2, 84),
                    anchor='mt')
 
-        self.tracked((W / 2, 372), self.cfg['eyebrow'], self.font('bold', 34),
+        self.tracked((W / 2, 226), self.cfg['eyebrow'], self.font('bold', 32),
                      ORANGE, 12, anchor='m')
         title = self.cfg['title']
-        self.text((W / 2, 428), title, self.fit('display', title, 112, CW), INK,
+        self.text((W / 2, 274), title, self.fit('display', title, 108, CW), INK,
                   anchor='ma')
         sub = self.cfg.get('subtitle')
         if sub:
-            self.text((W / 2, 556), sub, self.fit('display7', sub, 66, CW), ORANGE,
+            self.text((W / 2, 396), sub, self.fit('display7', sub, 62, CW), ORANGE,
                       anchor='ma')
 
-        mark = 42
+        mark = 40
         self.line([M, DIVIDER_Y, W / 2 - mark - 26, DIVIDER_Y], LINE, 2)
         self.line([W / 2 + mark + 26, DIVIDER_Y, W - M, DIVIDER_Y], LINE, 2)
         self.paste(self.asset('scripts/flyer/assets/rust-mark.png'), mark,
                    (W / 2 - mark / 2 - 1, DIVIDER_Y), anchor='lm')
 
+    @staticmethod
+    def _topic(s):
+        # topics were written to trail the speaker ("· foo"); on their own line
+        # under it, the leading dot is noise
+        return s.lstrip('·• ').strip()
+
     def layout(self):
         """Anchor the stack from the bottom edge so cards can't silently overflow.
 
-        Steps down through DENSITIES until the content fits; raises rather than
-        letting a card run off the page or under the footer.
+        Talks sit side by side as columns; the info rows share one card as
+        cells. Steps down through DENSITIES until the content fits; raises
+        rather than letting a card run under the header or the footer.
         """
         talks = self.cfg['talks']
+        info = self.cfg['info']
         best = None
         for d in DENSITIES:
             self.d = d
-            self.card_x = M + d['pad'] + d['tile'] + 36
-            self.card_w = W - M - d['pad'] - self.card_x
+            n = len(talks)
+            self.col_w = (CW - COL_GAP * (n - 1)) / n
+            text_w = self.col_w - 2 * d['pad']
             f_title = self.font('display7', d['title'])
-            self.wrapped = [self.wrap_balanced(t['title'], f_title, self.card_w - 30)
-                            for t in talks]
-            content = max(28 + 18 + len(ls) * d['lead'] + 14 + 42
-                          for ls in self.wrapped)
-            self.card_h = max(d['pad'] * 2 + d['tile'], d['pad'] * 2 + content)
-            self.info_h = 40 + d['row_h'] * len(self.cfg['info'])
+            f_topic = self.font('body', d['topic'])
+            self.wrapped = [self.wrap_balanced(t['title'], f_title, text_w) for t in talks]
+            self.topics = [self.wrap(self._topic(t.get('topic', '')), f_topic, text_w)
+                           for t in talks]
+            self.card_h = max(
+                d['pad'] * 2 + d['tile'] + 24 + len(ls) * d['lead'] + 14
+                + d['speaker'] * 1.35 + len(tp) * d['topic'] * 1.35
+                for ls, tp in zip(self.wrapped, self.topics))
+
+            self.cell_w = CW / len(info)
+            f_weak = self.font('body', d['weak'])
+            self.weak = [self.wrap(r.get('weak', ''), f_weak, self.cell_w - INFO_TEXT_X - 40)
+                         for r in info]
+            self.info_h = 2 * 30 + d['strong'] * 1.3 + max(
+                len(w) for w in self.weak) * d['weak'] * 1.35
 
             self.credit_top = H - STRIPE_H - 30 - CREDIT_H
             strip = CONTACT_LINE_H + d['gap'] // 2 if 'qrs' in self.cfg else 0
             self.foot_top = self.credit_top - d['gap'] - strip - FOOT_H
             self.info_top = self.foot_top - d['gap'] - self.info_h
-            stack = len(talks) * self.card_h + (len(talks) - 1) * 34
-            self.cards_top = self.info_top - d['gap'] - stack
+            self.cards_top = self.info_top - d['gap'] - self.card_h
             best = self.cards_top
-            if self.cards_top > DIVIDER_Y + 46:
+            if self.cards_top > DIVIDER_Y + 40 and max(map(len, self.weak)) <= 2:
                 return
         raise SystemExit(
             f'Content overflows the page even at the tightest density (cards would '
-            f'start at {best:.0f}, need > {DIVIDER_Y + 46}). Shorten the talk titles, '
-            f'drop an info row, or split the event across two flyers.')
+            f'start at {best:.0f}, need > {DIVIDER_Y + 40}). Shorten the talk titles '
+            f'or topics, shorten the info text, or drop an info row.')
 
     def draw_talks(self):
         d = self.d
         tile = d['tile']
         f_title = self.font('display7', d['title'])
+        f_speaker, f_topic = self.font('bold', d['speaker']), self.font('body', d['topic'])
         y = self.cards_top
-        for talk, lines in zip(self.cfg['talks'], self.wrapped):
-            self.rrect([M, y, W - M, y + self.card_h], 34, fill=WHITE,
+        for i, (talk, lines, topic) in enumerate(zip(self.cfg['talks'], self.wrapped,
+                                                     self.topics)):
+            x = M + i * (self.col_w + COL_GAP)
+            text_w = self.col_w - 2 * d['pad']
+            self.rrect([x, y, x + self.col_w, y + self.card_h], 34, fill=WHITE,
                        outline=LINE, width=3)
-            by = y + (self.card_h - tile) / 2
-            self.rrect([M + d['pad'], by, M + d['pad'] + tile, by + tile],
-                       26, fill=TINT)
-            self.icon(talk['icon'], M + d['pad'] + tile / 2, by + tile / 2, tile * 0.60)
-
-            block = 28 + 18 + len(lines) * d['lead'] + 14 + 42
-            ty = y + (self.card_h - block) / 2
-            self.tracked((self.card_x, ty), talk['label'], self.font('bold', 26),
-                         ORANGE, 6)
-            ty += 46
+            tx, ty = x + d['pad'], y + d['pad']
+            self.rrect([tx, ty, tx + tile, ty + tile], 22, fill=TINT)
+            self.icon(talk['icon'], tx + tile / 2, ty + tile / 2, tile * 0.60)
+            self.tracked((tx + tile + 24, ty + tile / 2 - 13), talk['label'],
+                         self.font('bold', 26), ORANGE, 6)
+            ty += tile + 24
             for ln in lines:
-                self.text((self.card_x, ty), ln, f_title, INK)
+                self.text((tx, ty), ln, f_title, INK)
                 ty += d['lead']
             ty += 14
-            speaker = talk['speaker']
-            self.text((self.card_x, ty), speaker, self.font('bold', 34), INK2)
-            if talk.get('topic'):
-                w = self.measure(speaker, self.font('bold', 34))
-                self.text((self.card_x + w + 18, ty + 3), talk['topic'],
-                          self.font('body', 31), MUTED)
-            y += self.card_h + 34
+            self.text((tx, ty), talk['speaker'],
+                      self.fit('bold', talk['speaker'], d['speaker'], text_w), INK2)
+            ty += d['speaker'] * 1.35
+            for ln in topic:
+                self.text((tx, ty), ln, f_topic, MUTED)
+                ty += d['topic'] * 1.35
 
     def draw_info(self):
-        top = self.info_top
+        d, top = self.d, self.info_top
         self.rrect([M, top, W - M, top + self.info_h], 34, fill=WHITE,
                    outline=LINE, width=3)
-        row_h = self.d['row_h']
-        for i, row in enumerate(self.cfg['info']):
-            cy = top + 20 + row_h * i + row_h / 2
+        for i, (row, weak) in enumerate(zip(self.cfg['info'], self.weak)):
+            x = M + i * self.cell_w
             if i:
-                self.line([M + 46, cy - row_h / 2, W - M - 46, cy - row_h / 2], LINE, 2)
-            self.icon(row['icon'], M + 92, cy, 54)
-            x = M + 150
-            self.text((x, cy), row['strong'], self.font('bold', 40), INK, anchor='lm')
-            if row.get('weak'):
-                x += self.measure(row['strong'], self.font('bold', 40)) + 22
-                self.ellipse([x, cy - 4, x + 8, cy + 4], fill=ORANGE)
-                self.text((x + 24, cy + 1), row['weak'], self.font('body', 36),
-                          MUTED, anchor='lm')
+                self.line([x, top + 26, x, top + self.info_h - 26], LINE, 2)
+            block = d['strong'] * 1.3 + len(weak) * d['weak'] * 1.35
+            ty = top + (self.info_h - block) / 2
+            self.icon(row['icon'], x + 66, top + self.info_h / 2, 52)
+            tx = x + INFO_TEXT_X
+            self.text((tx, ty), row['strong'],
+                      self.fit('bold', row['strong'], d['strong'],
+                               self.cell_w - INFO_TEXT_X - 40),
+                      INK)
+            ty += d['strong'] * 1.3
+            for ln in weak:
+                self.text((tx, ty), ln, self.font('body', d['weak']), MUTED)
+                ty += d['weak'] * 1.35
 
     def qr_block(self, x, w, url):
         """Orange block with the QR on a white card; returns where text starts."""
@@ -461,15 +488,20 @@ class Flyer:
     def draw_credit(self):
         cy = self.credit_top + 26
         host = self.cfg.get('host')
+        right = self.cfg.get('footer_right', [])
         if host:
             self.tracked((M, cy - 26), host['label'], self.font('bold', 26), MUTED, 7)
+            logos = [self.asset(rel) for rel in host.get('logos', [host.get('logo')])]
+            # shrink the whole logo row (never grow it) so it clears footer_right
+            right_w = max((self.measure(ln, self.font('semi', 32)) for ln in right), default=0)
+            avail = W - 2 * M - right_w - (64 if right else 0) - 48 * (len(logos) - 1)
+            natural = sum(l.size[0] * 96 / l.size[1] for l in logos)
+            h = 96 * min(1, avail / natural)
             x = M
-            for rel in host.get('logos', [host.get('logo')]):
-                logo = self.asset(rel)
-                w = logo.size[0] * 96 / logo.size[1]
-                self.paste(logo, w, (x, cy + 4))
+            for logo in logos:
+                w = logo.size[0] * h / logo.size[1]
+                self.paste(logo, w, (x, cy + 4 + (96 - h) / 2))
                 x += w + 48
-        right = self.cfg.get('footer_right', [])
         for i, ln in enumerate(right):
             style = ('semi', 32, MUTED) if i == 0 else ('body', 30, LIGHT)
             self.text((W - M, cy + 26 + i * 48), ln,

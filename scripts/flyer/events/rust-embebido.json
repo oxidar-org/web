@@ -30,7 +30,7 @@
     {"icon": "screen", "strong": "También online", "weak": "YouTube + emulador, a tu ritmo"}
   ],
   "qrs": [
-    {"url": "https://luma.com/a46vcdf4", "title": "Bariloche", "caption": "INVAP · lugar a confirmar"},
+    {"url": "https://luma.com/a46vcdf4", "title": "Bariloche", "caption": "UNRN · Sede Ingeniería, Anasagasti 1463"},
     {"url": "https://luma.com/s6xjsts6", "title": "Santa Fe", "caption": "Universidad Nacional del Litoral"}
   ],
   "contacts": [
@@ -40,7 +40,7 @@
   ],
   "host": {
     "label": "SEDES A CARGO DE",
-    "logos": ["scripts/flyer/assets/partner-invap.png", "scripts/flyer/assets/partner-unl.png"]
+    "logos": ["scripts/flyer/assets/partner-invap.png", "scripts/flyer/assets/partner-unrn.png", "scripts/flyer/assets/partner-unl.png"]
   },
   "footer_right": ["Comunidad Rust de Latinoamérica", "Bariloche · Santa Fe · 2026"],
   "output": "static/images/posts/rust-embebido/flyer.jpeg"

@@ -3,7 +3,7 @@ date = '2026-10-29T10:00:00-03:00'
 draft = false
 hiddenFromHomePage = false
 title = 'Workshop de Rust Embebido: Bariloche, Santa Fe y online'
-description = "El sábado 12 de diciembre hacemos un workshop de Rust embebido en dos sedes a la vez: Bariloche, con el equipo de INVAP, y Santa Fe, con la Universidad Nacional del Litoral. También se puede seguir online."
+description = "El sábado 12 de diciembre hacemos un workshop de Rust embebido en dos sedes a la vez: Bariloche, en la Universidad Nacional de Río Negro con el equipo de INVAP, y Santa Fe, con la Universidad Nacional del Litoral. También se puede seguir online."
 tags = ["rust", "embebidos", "no_std", "microcontroladores", "workshop"]
 categories = ["Eventos", "Comunidad"]
 translationKey = "rust-embebido"
@@ -11,7 +11,7 @@ translationKey = "rust-embebido"
 
 **El sábado 12 de diciembre Oxidar se multiplica**: hacemos un workshop de Rust embebido en dos ciudades al mismo tiempo, **Bariloche** y **Santa Fe**, y para quienes no puedan acercarse, también se va a poder seguir online.
 
-<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Workshop de Rust Embebido - flyer del evento" style="width:100%; max-width:450px; margin: 20px auto; display: block;">
+<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Workshop de Rust Embebido - flyer del evento" style="width:100%; max-width:600px; margin: 20px auto; display: block;">
 
 ## ¿Por qué Rust en sistemas embebidos?
 
@@ -25,7 +25,7 @@ En este workshop vamos a dar los primeros pasos en ese mundo.
 
 Este evento lo hacemos de la mano de dos equipos locales que van a llevar adelante cada sede:
 
-- **Bariloche**: a cargo de un equipo de **INVAP**. Lugar a confirmar.
+- **Bariloche**: a cargo de un equipo de **INVAP**, en la **Universidad Nacional de Río Negro (UNRN)**, Sede Ingeniería: Anasagasti 1463, San Carlos de Bariloche.
 - **Santa Fe**: a cargo de la **Universidad Nacional del Litoral**. Edificio a confirmar.
 
 Desde **Oxidar.org** coordinamos el evento y damos soporte online a las dos sedes durante toda la jornada.
@@ -53,7 +53,7 @@ La dinámica es parecida a la del [hackathon que hicimos en Buenos Aires](/snake
 
 * **Fecha:** sábado 12 de diciembre de 2026
 * **Horario:** 11:00 a 18:00 hs (Argentina)
-* **Sedes:** Bariloche (INVAP, lugar a confirmar) y Santa Fe (Universidad Nacional del Litoral)
+* **Sedes:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, con INVAP) y Santa Fe (Universidad Nacional del Litoral)
 * **Online:** YouTube + emulador autoguiado
 * **Requisitos:** traer tu laptop con el toolchain de Rust instalado
 * **Entrada:** libre y gratuita, con inscripción previa
