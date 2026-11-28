@@ -13,3 +13,51 @@
     max-width: 100%;
   }
 }
+
+// Luma register buttons (see layouts/shortcodes/luma-register.html).
+// Light: deep rust + white text; dark: house orange (#f37233) + dark text,
+// both above WCAG AA contrast. Selector doubled up to beat FixIt's
+// `.single .content a` link colours.
+.luma-register-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+a.luma-register,
+.single .content a.luma-register {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  background-color: #b8460f;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: #96380b;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  [data-theme='dark'] & {
+    background-color: #f37233;
+    color: #161209;
+
+    &:hover,
+    &:focus-visible {
+      background-color: #f58c56;
+      color: #161209;
+    }
+  }
+}

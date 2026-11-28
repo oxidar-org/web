@@ -1,0 +1,5 @@
+{{- /* Loads Luma's checkout script once, only on pages that use the
+       luma-register shortcode (layouts/shortcodes/luma-register.html). */ -}}
+{{- if and .IsPage (.HasShortcode "luma-register") }}
+<script id="luma-checkout" src="https://embed.lu.ma/checkout-button.js"></script>
+{{- end -}}

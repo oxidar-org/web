@@ -711,6 +711,11 @@ page = ["HTML", "MarkDown"]
 section = ["HTML", "RSS"]
 taxonomy = ["HTML", "RSS"]
 
+# FixIt custom partial hooks (layouts/_partials/custom/)
+[params.customPartials]
+# Luma checkout script, only on pages using the luma-register shortcode
+assets = ["custom/luma-checkout.html"]
+
 [caches]
 [caches.images]
 dir = ':cacheDir/images'

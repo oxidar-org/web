@@ -1,0 +1,13 @@
+{{- /* Luma "register" (checkout) button for one event.
+       Usage: {{< luma-register id="evt-XXXX" url="https://luma.com/xxxx" label="Inscribirme · Ciudad" >}}
+       - id:    Luma event id (evt-...), opens the checkout overlay.
+       - url:   public luma.com page; it is the href, so the link works without JS.
+       - label: button text (optional, defaults per language).
+       The checkout script is added once per page by
+       layouts/_partials/custom/luma-checkout.html (params.customPartials.assets). */ -}}
+{{- $id := .Get "id" -}}
+{{- $url := .Get "url" | default (printf "https://luma.com/event/%s" $id) -}}
+{{- $fallback := cond (eq .Page.Language.Lang "en") "Register for event" "Inscribirme" -}}
+{{- $label := .Get "label" | default $fallback -}}
+<a href="{{ $url }}" class="luma-checkout--button luma-register" data-luma-action="checkout" data-luma-event-id="{{ $id }}">{{ $label }}</a>
+{{- /**/ -}}

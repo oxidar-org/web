@@ -1,7 +1,7 @@
 {
   "eyebrow": "WORKSHOP",
   "title": "Rust Embebido",
-  "subtitle": "Bariloche + Santa Fe + online",
+  "subtitle": "Bariloche + Santa Fe + Tucumán + online",
   "talks": [
     {
       "label": "PARTE 01",
@@ -30,8 +30,9 @@
     {"icon": "screen", "strong": "También online", "weak": "YouTube + emulador, a tu ritmo"}
   ],
   "qrs": [
-    {"url": "https://luma.com/a46vcdf4", "title": "Bariloche", "caption": "UNRN · Sede Ingeniería, Anasagasti 1463"},
-    {"url": "https://luma.com/s6xjsts6", "title": "Santa Fe", "caption": "Universidad Nacional del Litoral"}
+    {"url": "https://luma.com/a46vcdf4", "title": "Bariloche", "caption": "UNRN · Sede Ingeniería"},
+    {"url": "https://luma.com/s6xjsts6", "title": "Santa Fe", "caption": "Universidad Nacional del Litoral"},
+    {"url": "https://luma.com/6qoek9ub", "title": "Tucumán", "caption": "UNT · Facultad de Medicina"}
   ],
   "contacts": [
     {"icon": "globe", "label": "oxidar.org"},
@@ -42,6 +43,6 @@
     "label": "SEDES A CARGO DE",
     "logos": ["scripts/flyer/assets/partner-invap.png", "scripts/flyer/assets/partner-unrn.png", "scripts/flyer/assets/partner-unl.png"]
   },
-  "footer_right": ["Comunidad Rust de Latinoamérica", "Bariloche · Santa Fe · 2026"],
+  "footer_right": ["Comunidad Rust de Latinoamérica", "Bariloche · Santa Fe · Tucumán · 2026"],
   "output": "static/images/posts/rust-embebido/flyer.jpeg"
 }

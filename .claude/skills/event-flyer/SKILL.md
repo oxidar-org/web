@@ -43,7 +43,7 @@ the JPEG — the JSON is what makes the next correction a one-line edit.
 | `talks[]` | `label`, `icon`, `title`, `speaker`, `topic` — 1 to 3 talks, drawn as side-by-side cards; `topic` goes on its own line under the speaker (a leading `·` is dropped) |
 | `info[]` | `icon`, `strong`, `weak` — date, venue, format; 1 to 3 rows, drawn as cells of one card. `weak` wraps to at most two lines |
 | `qr_url` | Registration link, verified by reading it back out of the JPEG |
-| `qrs[]` | Instead of `qr_url`/`qr_caption`: two `{url, title, caption}` blocks side by side (e.g. one per venue); contacts drop to one line below. See `rust-embebido.json` |
+| `qrs[]` | Instead of `qr_url`/`qr_caption`: two or three `{url, title, caption}` blocks side by side (e.g. one per venue); contacts drop to one line below. With three, captions wrap to two lines at one shared size, so keep them short (`UNT · Facultad de Medicina`). See `rust-embebido.json` |
 | `host` | Optional `label` + `logo` partner credit, or `logos[]` for several partners |
 | `footer_right` | Two muted lines, bottom right |
 
