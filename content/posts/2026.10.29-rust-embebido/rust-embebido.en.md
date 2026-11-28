@@ -3,7 +3,7 @@ date = '2026-10-29T10:00:00-03:00'
 draft = false
 hiddenFromHomePage = false
 title = "Embedded Rust Workshop: Bariloche, Santa Fe, and Online"
-description = "On Saturday, December 12, we're holding an embedded Rust workshop at two venues at once: Bariloche, with the INVAP team, and Santa Fe, with the Universidad Nacional del Litoral. You can also follow along online."
+description = "On Saturday, December 12, we're holding an embedded Rust workshop at two venues at once: Bariloche, at the Universidad Nacional de Río Negro with the INVAP team, and Santa Fe, with the Universidad Nacional del Litoral. You can also follow along online."
 tags = ["rust", "embedded", "no_std", "microcontrollers", "workshop"]
 categories = ["Events", "Community"]
 translationKey = "rust-embebido"
@@ -24,7 +24,7 @@ In this workshop we'll take our first steps in that world.
 
 We're organizing this event together with two local teams who will run each venue:
 
-- **Bariloche**: run by a team from **INVAP**. Location to be confirmed.
+- **Bariloche**: run by a team from **INVAP**, at the **Universidad Nacional de Río Negro (UNRN)**, Engineering campus (Sede Ingeniería): Anasagasti 1463, San Carlos de Bariloche.
 - **Santa Fe**: run by the **Universidad Nacional del Litoral**. Building to be confirmed.
 
 From **Oxidar.org** we coordinate the event and provide online support to both venues throughout the day.
@@ -52,7 +52,7 @@ You can participate too! We'll stream on **YouTube**, and you'll be able to foll
 
 * **Date:** Saturday, December 12, 2026
 * **Time:** 11:00 to 18:00 (Argentina)
-* **Venues:** Bariloche (INVAP, location to be confirmed) and Santa Fe (Universidad Nacional del Litoral)
+* **Venues:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, with INVAP) and Santa Fe (Universidad Nacional del Litoral)
 * **Online:** YouTube + self-guided emulator
 * **Requirements:** bring your laptop with the Rust toolchain installed
 * **Admission:** free, with prior registration
