@@ -460,13 +460,26 @@ class Flyer:
                       anchor='lm')
 
     def draw_qr_pair(self):
-        """Two registration QRs side by side (e.g. one per venue), contacts below."""
+        """Two or three registration QRs side by side (e.g. one per venue),
+        contacts below. The QR card keeps its size so it still scans at 1080px;
+        with three blocks the text column narrows, so the caption may wrap."""
         top, gap = self.foot_top, 30
-        w = (CW - gap) / 2
-        for i, q in enumerate(self.cfg['qrs']):
+        qrs = self.cfg['qrs']
+        if len(qrs) not in (2, 3):
+            raise SystemExit(f'qrs[] takes 2 or 3 entries, got {len(qrs)}')
+        w = (CW - gap * (len(qrs) - 1)) / len(qrs)
+        # text column beside the QR card (same maths as qr_block's return value)
+        text_w = w - 28 - (FOOT_H - 56) - 30 - 28
+        if len(qrs) == 3:
+            # one caption size for the whole row, so the blocks read as a set
+            cap_size = min(self._caption_size(q.get('caption', ''), text_w) for q in qrs)
+        for i, q in enumerate(qrs):
             x = M + i * (w + gap)
             tx = self.qr_block(x, w, q['url'])
             max_w = x + w - 28 - tx
+            if len(qrs) == 3:
+                self._qr_text_narrow(tx, max_w, q, cap_size)
+                continue
             self.text((tx, top + FOOT_H / 2 - 30), q['title'],
                       self.fit('display', q['title'], 54, max_w), WHITE, anchor='lm')
             if q.get('caption'):
@@ -484,6 +497,36 @@ class Flyer:
             x += 46
             self.text((x, cy + 1), c['label'], f, INK, anchor='lm')
             x += self.measure(c['label'], f) + sep
+
+    def _caption_lines(self, caption, size, max_w):
+        f = self.font('semi', size)
+        lines = self.wrap_balanced(caption, f, max_w) if caption else []
+        fits = len(lines) <= 2 and all(self.measure(l, f) <= max_w for l in lines)
+        return lines, fits
+
+    def _caption_size(self, caption, max_w):
+        """Largest caption size (27 down to 22) that wraps to two lines."""
+        for size in range(27, 21, -1):
+            if self._caption_lines(caption, size, max_w)[1]:
+                return size
+        raise SystemExit(f'QR caption too long for three blocks: {caption!r}. '
+                         f'Shorten it.')
+
+    def _qr_text_narrow(self, tx, max_w, q, size):
+        """Title + caption beside a QR in a narrow (one-of-three) block: the
+        caption wraps to at most two balanced lines, the stack is centred."""
+        top = self.foot_top
+        f_title = self.fit('display', q['title'], 50, max_w)
+        title_h = f_title.size / SS
+        lines, _ = self._caption_lines(q.get('caption', ''), size, max_w)
+        lead = size * 1.3
+        block = title_h + (14 + len(lines) * lead if lines else 0)
+        y = top + (FOOT_H - block) / 2
+        self.text((tx, y + title_h / 2), q['title'], f_title, WHITE, anchor='lm')
+        y += title_h + 14
+        for ln in lines:
+            self.text((tx, y + lead / 2), ln, self.font('semi', size), WHITE, anchor='lm')
+            y += lead
 
     def draw_credit(self):
         cy = self.credit_top + 26
