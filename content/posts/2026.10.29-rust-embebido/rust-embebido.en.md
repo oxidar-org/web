@@ -41,6 +41,18 @@ The format is similar to the [hackathon we held in Buenos Aires](/snakear-recap/
 
 > **Note:** no prior experience with electronics or microcontrollers is required. The workshop is designed so that anyone who programs in Rust (or wants to get started) walks away with something new.
 
+## The kit
+
+At the venues we'll work with **Mini Lab**, the starter kit for embedded systems with Rust put together by INVAP and Fundación INVAP. It includes everything you need to build your first circuits, no soldering required:
+
+- **Raspberry Pi Pico 2**: the main board, with the **RP2350** microcontroller (up to 150 MHz, 4 MB of flash, 26 GPIO pins and 3.3 V logic).
+- **MPU6050 sensor**: accelerometer and gyroscope on a single chip, talking over **I2C**.
+- **Red LED** and **push button**, for your first outputs and inputs.
+- **Resistors**: 220 Ω, 1 kΩ, 4.7 kΩ and 10 kΩ.
+- **Breadboard** and **40 male-to-male Dupont jumper wires** to wire it all up.
+
+You can explore each component, what it's for and how we'll use it on the kit page (in Spanish): 👉 [Conocé tu kit](https://invap.github.io/mini-lab/pages/conoce-tu-kit/).
+
 ## What if I'm not in Bariloche, Santa Fe, or Tucumán?
 
 You can participate too! We'll stream on **YouTube**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. For questions and conversation, join our [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) channel.

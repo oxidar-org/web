@@ -42,6 +42,18 @@ La dinámica es parecida a la del [hackathon que hicimos en Buenos Aires](/snake
 
 > **Nota:** no hace falta experiencia previa con electrónica ni con microcontroladores. El workshop está pensado para que cualquiera que programe en Rust (o tenga ganas de empezar) se lleve algo nuevo.
 
+## El kit
+
+En las sedes vamos a trabajar con **Mini Lab**, el kit de iniciación a sistemas embebidos con Rust que prepararon INVAP y Fundación INVAP. Trae todo lo necesario para armar los primeros circuitos sin soldar:
+
+- **Raspberry Pi Pico 2**: la placa principal, con el microcontrolador **RP2350** (hasta 150 MHz, 4 MB de flash, 26 pines GPIO y lógica de 3.3 V).
+- **Sensor MPU6050**: acelerómetro y giroscopio en un mismo chip, que se comunica por **I2C**.
+- **LED rojo** y **botón pulsador**, para las primeras salidas y entradas.
+- **Resistencias** de 220 Ω, 1 kΩ, 4.7 kΩ y 10 kΩ.
+- **Protoboard** y **40 cables Dupont macho-macho** para conectar todo.
+
+Podés conocer cada componente, para qué sirve y cómo lo vamos a usar en la página del kit: 👉 [Conocé tu kit](https://invap.github.io/mini-lab/pages/conoce-tu-kit/).
+
 ## ¿Y si no estoy en Bariloche, Santa Fe ni Tucumán?
 
 ¡También podés participar! Vamos a transmitir por **YouTube** y vas a poder seguir el workshop a tu ritmo con un **emulador** que vamos a compartir, de forma autoguiada, sin necesidad de tener el hardware. Las dudas y la charla, en nuestro canal de [Telegram](https://t.me/+7PgAQVPclxIzOGQ0).
