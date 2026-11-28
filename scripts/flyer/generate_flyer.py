@@ -461,15 +461,20 @@ class Flyer:
     def draw_credit(self):
         cy = self.credit_top + 26
         host = self.cfg.get('host')
+        right = self.cfg.get('footer_right', [])
         if host:
             self.tracked((M, cy - 26), host['label'], self.font('bold', 26), MUTED, 7)
+            logos = [self.asset(rel) for rel in host.get('logos', [host.get('logo')])]
+            # shrink the whole logo row (never grow it) so it clears footer_right
+            right_w = max((self.measure(ln, self.font('semi', 32)) for ln in right), default=0)
+            avail = W - 2 * M - right_w - (64 if right else 0) - 48 * (len(logos) - 1)
+            natural = sum(l.size[0] * 96 / l.size[1] for l in logos)
+            h = 96 * min(1, avail / natural)
             x = M
-            for rel in host.get('logos', [host.get('logo')]):
-                logo = self.asset(rel)
-                w = logo.size[0] * 96 / logo.size[1]
-                self.paste(logo, w, (x, cy + 4))
+            for logo in logos:
+                w = logo.size[0] * h / logo.size[1]
+                self.paste(logo, w, (x, cy + 4 + (96 - h) / 2))
                 x += w + 48
-        right = self.cfg.get('footer_right', [])
         for i, ln in enumerate(right):
             style = ('semi', 32, MUTED) if i == 0 else ('body', 30, LIGHT)
             self.text((W - M, cy + 26 + i * 48), ln,
