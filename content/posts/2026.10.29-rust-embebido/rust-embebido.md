@@ -11,7 +11,7 @@ translationKey = "rust-embebido"
 
 **El sábado 12 de diciembre Oxidar se multiplica**: hacemos un workshop de Rust embebido en dos ciudades al mismo tiempo, **Bariloche** y **Santa Fe**, y para quienes no puedan acercarse, también se va a poder seguir online.
 
-<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Workshop de Rust Embebido - flyer del evento" style="width:100%; max-width:450px; margin: 20px auto; display: block;">
+<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Workshop de Rust Embebido - flyer del evento" style="width:100%; max-width:600px; margin: 20px auto; display: block;">
 
 ## ¿Por qué Rust en sistemas embebidos?
 

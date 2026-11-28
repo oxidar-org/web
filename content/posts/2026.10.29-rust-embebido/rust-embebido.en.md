@@ -10,7 +10,7 @@ translationKey = "rust-embebido"
 +++
 **On Saturday, December 12th, Oxidar multiplies**: we're running an embedded Rust workshop in two cities at the same time, **Bariloche** and **Santa Fe**, and for those who can't make it in person, it will also be possible to follow along online.
 
-<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Embedded Rust Workshop - event flyer" style="width:100%; max-width:450px; margin: 20px auto; display: block;">
+<img src="/images/posts/rust-embebido/flyer.jpeg" alt="Embedded Rust Workshop - event flyer" style="width:100%; max-width:600px; margin: 20px auto; display: block;">
 
 ## Why Rust for embedded systems?
 

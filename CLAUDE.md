@@ -233,9 +233,10 @@ The site generates multiple output formats (configured in hugo.toml):
 - Triggered by `social-share.yaml` and `social-share-publish.yaml` workflows
 
 ### Event Flyers (`scripts/flyer/`)
-- Renders event flyers in the house style (1728x2304, Rust orange, QR to registration)
+- Renders event flyers in the house style (1728x1728 square, the Luma event-cover aspect; Rust orange, QR to registration)
 - `generate_flyer.py <config.json>` - one JSON per event in `scripts/flyer/events/`
 - Commit both the JSON and the rendered image; never hand-edit a flyer
+- The same image is the Luma cover: upload the full-size JPEG (QRs scan down to 1080px)
 - See the `event-flyer` skill in `.claude/skills/` for the authoring guide
 
 ### Shared Utilities (`scripts/shared/`)

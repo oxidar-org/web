@@ -7,10 +7,16 @@ description: Use when an Oxidar.org post needs an event flyer, poster or promoti
 
 ## Overview
 
-Every Oxidar flyer shares one house style: a 1728x2304 paper-white poster with
-Rust orange accents, rounded cards, and a QR to registration. It is rendered
-from JSON by `scripts/flyer/generate_flyer.py` — you do not draw it by hand and
-you do not edit the pixels of an existing one.
+Every Oxidar flyer shares one house style: a **1728x1728 square** paper-white
+poster with Rust orange accents, rounded cards, and a QR to registration. It is
+rendered from JSON by `scripts/flyer/generate_flyer.py` — you do not draw it by
+hand and you do not edit the pixels of an existing one.
+
+The square is deliberate: it is Luma's 1:1 event-cover aspect, so **the same
+JPEG** goes in the post and is uploaded as the Luma cover — no separate crop or
+padded copy. Upload the full 1728px file; the QRs are verified to scan down to
+1080px, not smaller. (Flyers before December 2026 were 1728x2304 portrait;
+they are left as published.)
 
 ## When to Use
 
@@ -34,8 +40,8 @@ the JPEG — the JSON is what makes the next correction a one-line edit.
 | Key | Notes |
 |-----|-------|
 | `title` / `subtitle` | Auto-shrink to fit the width; no manual sizing |
-| `talks[]` | `label`, `icon`, `title`, `speaker`, `topic` — 1 to 3 talks |
-| `info[]` | `icon`, `strong`, `weak` — date, venue, format |
+| `talks[]` | `label`, `icon`, `title`, `speaker`, `topic` — 1 to 3 talks, drawn as side-by-side cards; `topic` goes on its own line under the speaker (a leading `·` is dropped) |
+| `info[]` | `icon`, `strong`, `weak` — date, venue, format; 1 to 3 rows, drawn as cells of one card. `weak` wraps to at most two lines |
 | `qr_url` | Registration link, verified by reading it back out of the JPEG |
 | `qrs[]` | Instead of `qr_url`/`qr_caption`: two `{url, title, caption}` blocks side by side (e.g. one per venue); contacts drop to one line below. See `rust-embebido.json` |
 | `host` | Optional `label` + `logo` partner credit, or `logos[]` for several partners |
