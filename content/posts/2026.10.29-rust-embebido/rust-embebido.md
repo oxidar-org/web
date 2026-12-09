@@ -56,9 +56,11 @@ Podés conocer cada componente, para qué sirve y cómo lo vamos a usar en la p�
 
 ## ¿Y si no estoy en Bariloche, Santa Fe ni Tucumán?
 
-¡También podés participar! Vamos a transmitir por **YouTube** y vas a poder seguir el workshop a tu ritmo con un **emulador** que vamos a compartir, de forma autoguiada, sin necesidad de tener el hardware. Las dudas y la charla, en nuestro canal de [Telegram](https://t.me/+7PgAQVPclxIzOGQ0).
+¡También podés participar! Vamos a transmitir por **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)** y vas a poder seguir el workshop a tu ritmo con un **emulador** que vamos a compartir, de forma autoguiada, sin necesidad de tener el hardware. Las preguntas durante el evento, en el [Discord de Oxidar](https://discord.com/channels/1509311843091353600/1509311844190523636).
 
-<!-- TODO: link al stream de YouTube y al emulador cuando estén disponibles -->
+{{< youtube ch8O7Lcj8zQ >}}
+
+<!-- TODO: link al emulador cuando esté disponible -->
 
 ---
 
@@ -67,7 +69,7 @@ Podés conocer cada componente, para qué sirve y cómo lo vamos a usar en la p�
 * **Fecha:** sábado 12 de diciembre de 2026
 * **Horario:** 11:00 a 18:00 hs (Argentina)
 * **Sedes:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, con INVAP), Santa Fe (Universidad Nacional del Litoral) y Tucumán (UNT, Facultad de Medicina, Lamadrid 875)
-* **Online:** YouTube + emulador autoguiado
+* **Online:** [YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ) + emulador autoguiado
 * **Requisitos:** traer tu laptop con el toolchain de Rust instalado
 * **Entrada:** libre y gratuita, con inscripción previa
 

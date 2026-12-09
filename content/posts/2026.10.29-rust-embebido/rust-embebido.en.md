@@ -55,9 +55,11 @@ You can explore each component, what it's for and how we'll use it on the kit pa
 
 ## What if I'm not in Bariloche, Santa Fe, or Tucumán?
 
-You can participate too! We'll stream on **YouTube**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. For questions and conversation, join our [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) channel.
+You can participate too! We'll stream on **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. Questions during the event go to the [Oxidar Discord](https://discord.com/channels/1509311843091353600/1509311844190523636).
 
-<!-- TODO: link to the YouTube stream and the emulator when available -->
+{{< youtube ch8O7Lcj8zQ >}}
+
+<!-- TODO: link to the emulator when available -->
 
 ---
 
@@ -66,7 +68,7 @@ You can participate too! We'll stream on **YouTube**, and you'll be able to foll
 * **Date:** Saturday, December 12, 2026
 * **Time:** 11:00 to 18:00 (Argentina)
 * **Venues:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, with INVAP), Santa Fe (Universidad Nacional del Litoral), and Tucumán (UNT, Facultad de Medicina, Lamadrid 875)
-* **Online:** YouTube + self-guided emulator
+* **Online:** [YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ) + self-guided emulator
 * **Requirements:** bring your laptop with the Rust toolchain installed
 * **Admission:** free, with prior registration
 
