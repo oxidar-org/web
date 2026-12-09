@@ -1,0 +1,22 @@
+{
+  "name": "tandil-raytracing-slides",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open slides.md",
+    "build": "slidev build slides.md && node bundle.mjs",
+    "export": "slidev export slides.md",
+    "bundle": "node bundle.mjs"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.49.0",
+    "@slidev/theme-default": "latest",
+    "slidev-theme-neocarbon": "latest"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "playwright-chromium": "^1.62.1",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}

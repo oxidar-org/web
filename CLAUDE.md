@@ -239,6 +239,11 @@ The site generates multiple output formats (configured in hugo.toml):
 - The same image is the Luma cover: upload the full-size JPEG (QRs scan down to 1080px)
 - See the `event-flyer` skill in `.claude/skills/` for the authoring guide
 
+### Event Slides (`slides/`)
+- One Slidev deck per event in `slides/<slug>/`, outside `content/` so Hugo never builds it
+- New decks are copied from the newest one; see the `event-deck` skill in `.claude/skills/`
+- After the event, the PDF export goes in `assets/slides/<slug>.pdf` and is linked from the post
+
 ### Shared Utilities (`scripts/shared/`)
 - `detect.py` - Detects new/modified posts via git diff
 - `ai/` - AI client factory for reuse across scripts

@@ -3,3 +3,9 @@
 /resources/_gen/
 /.hugo_build.lock
 __pycache__/
+
+# Slidev decks (slides/<deck>/)
+node_modules/
+slides/*/dist/
+.slidev/
+slides/*/slides-export.pdf
