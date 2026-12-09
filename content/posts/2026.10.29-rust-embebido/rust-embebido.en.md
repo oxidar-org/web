@@ -55,11 +55,9 @@ You can explore each component, what it's for and how we'll use it on the kit pa
 
 ## What if I'm not in Bariloche, Santa Fe, or Tucumán?
 
-You can participate too! We'll stream on **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. Questions during the event go to the [Oxidar Discord](https://discord.gg/MQ4auD4gGq).
+You can participate too! We'll stream on **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)**, and you'll be able to follow the workshop at your own pace with the **[Velxio](https://velxio.dev/)** emulator, in a self-guided way, with no need to have the hardware. Questions during the event go to the [Oxidar Discord](https://discord.gg/MQ4auD4gGq).
 
 {{< youtube ch8O7Lcj8zQ >}}
-
-<!-- TODO: link to the emulator when available -->
 
 ---
 
@@ -68,7 +66,7 @@ You can participate too! We'll stream on **[YouTube](https://www.youtube.com/liv
 * **Date:** Saturday, December 12, 2026
 * **Time:** 11:00 to 18:00 (Argentina)
 * **Venues:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, with INVAP), Santa Fe (Universidad Nacional del Litoral), and Tucumán (UNT, Facultad de Medicina, Lamadrid 875)
-* **Online:** [YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ) + self-guided emulator
+* **Online:** [YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ) + self-guided emulator ([Velxio](https://velxio.dev/))
 * **Requirements:** bring your laptop with the Rust toolchain installed
 * **Admission:** free, with prior registration
 

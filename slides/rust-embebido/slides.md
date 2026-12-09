@@ -327,8 +327,8 @@ layout: full
 <p style="font-size: 0.8rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Stream en YouTube</p>
 </div>
 <div style="text-align: center;">
-<div class="qr-pending" style="width: 150px; height: 150px;">QR del emulador<br/>pendiente</div>
-<p style="font-size: 0.8rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Emulador</p>
+<img src="/qr/emulador.png" style="width: 150px; height: 150px;" />
+<p style="font-size: 0.8rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Emulador · velxio.dev</p>
 </div>
 <div style="text-align: center;">
 <img src="/qr/discord.png" style="width: 150px; height: 150px;" />
