@@ -36,7 +36,7 @@ The auditorium was filled mostly with students from the faculty. Thanks to **Jos
 Were you interested in the talk or do you want to keep learning about Rust? The **Oxidar** community is always open to new contributors!
 
 ### Ways to participate:
-- **Join the discussions** on [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) or on our [Discord](https://discord.gg/EMpekX7en)
+- **Join the discussions** on [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) or on our [Discord](https://discord.gg/MQ4auD4gGq)
 - **Explore the projects** on our [GitHub](https://github.com/oxidar-org)
 - **Follow our events** on the [public Oxidar calendar](https://calendar.google.com/calendar/embed?src=c_ac1102f85b1a406dd0a442876323f149a9c72aa29381a26e2af2c82cabc28661%40group.calendar.google.com&ctz=America%2FArgentina%2FBuenos_Aires) — *our talks are open, you can always join*
 - **Want the next one to be at your school or in your city?** Write to us at [admin@oxidar.org](mailto:admin@oxidar.org) 🦀

@@ -24,7 +24,7 @@ const targets = {
   evento:   ['https://oxidar.org/rust-embebido/', oxidar],
   github:   ['https://github.com/oxidar-org', svgUri(icon(siGithub))],
   telegram: ['https://t.me/+7PgAQVPclxIzOGQ0', svgUri(icon(siTelegram))],
-  discord:  ['https://discord.com/channels/1509311843091353600/1509311844190523636', svgUri(icon(siDiscord))],
+  discord:  ['https://discord.gg/MQ4auD4gGq', svgUri(icon(siDiscord))],
   tandil:   ['https://www.youtube.com/watch?v=4HSapIeFD6o', svgUri(icon(siYoutube))],
   stream:   ['https://www.youtube.com/live/ch8O7Lcj8zQ', svgUri(icon(siYoutube))],
   linkedin: ['https://linkedin.com/company/oxidar-org', svgUri(linkedin)],

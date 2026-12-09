@@ -41,7 +41,7 @@ Our main communication channel is our **Telegram group**, where:
 
 You can also find us on our **Discord server**:
 
-### **[🎮 Join Oxidar's Discord](https://discord.gg/EMpekX7en)**
+### **[🎮 Join Oxidar's Discord](https://discord.gg/MQ4auD4gGq)**
 
 ### 📱 Quick access with QR Code
 
