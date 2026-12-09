@@ -17,6 +17,8 @@ const linkedin = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><r
 const oxidar = `data:image/png;base64,${readFileSync('public/logo.png').toString('base64')}`;
 // quiz.com's own touch icon (not in simple-icons), vendored in assets/.
 const quizLogo = `data:image/png;base64,${readFileSync('assets/quiz-logo.png').toString('base64')}`;
+// Velxio's own favicon (the emulator), vendored in assets/.
+const velxioLogo = `data:image/svg+xml;base64,${readFileSync('assets/velxio-logo.svg').toString('base64')}`;
 const svgUri = (svg) => `data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}`;
 
 const targets = {
@@ -32,7 +34,7 @@ const targets = {
   // INVAP's kit page: no platform logo vendored yet, so a plain code.
   kit:      ['https://invap.github.io/mini-lab/pages/conoce-tu-kit/', null],
   quiz:     ['https://quiz.com/2a3c2aab-e884-4b71-b4e2-1a26f4ffe71c/', quizLogo],
-  // TODO: add `emulador` once the URL exists.
+  emulador: ['https://velxio.dev/', velxioLogo],
 };
 
 const SIZE = 600;
