@@ -1,0 +1,75 @@
+/* Global deck styles — a <style> block inside slides.md is scoped to its own
+   slide, so brand tokens and the font import must live here to apply deck-wide. */
+/* Fonts are self-hosted so the deck works with no network at the venue. */
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/press-start-2p.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter.woff2') format('woff2');
+}
+
+:root {
+  --nc-accent: #CE422B;
+  --nc-accent-rgb: 206, 66, 43;
+}
+
+/* The theme sets heading fonts with !important, so the pixel font needs a
+   class here rather than an inline font-family on the span. */
+.pixel-font,
+h1 .pixel-font {
+  font-family: 'Press Start 2P', monospace !important;
+}
+
+/* Slidev's "go to slide" autocomplete floats over the top-right of every slide.
+   It is presentation chrome, not content — hide it. */
+.autocomplete-list {
+  display: none !important;
+}
+
+/* Stand-in for a QR whose URL does not exist yet. Swap for an <img> once
+   gen-qr.mjs has the target. */
+.qr-pending {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--nc-accent);
+  border-radius: 8px;
+  color: var(--nc-text-dim);
+  font-size: 0.75rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+
+/* Partner logos are dark artwork on transparent; give them a light plate so
+   they read on the dark cards. */
+.logo-pill {
+  flex: none;
+  width: 210px;
+  height: 64px;
+  padding: 0.6rem 1rem;
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-pill img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* UNT ships its logo in white only, so it sits on a dark plate instead. */
+.logo-pill.on-dark {
+  background: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
