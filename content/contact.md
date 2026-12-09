@@ -41,7 +41,7 @@ Nuestro principal canal de comunicación es nuestro **grupo de Telegram**, donde
 
 También puedes encontrarnos en nuestro **servidor de Discord**:
 
-### **[🎮 Únete al Discord de Oxidar](https://discord.gg/EMpekX7en)**
+### **[🎮 Únete al Discord de Oxidar](https://discord.gg/MQ4auD4gGq)**
 
 ### 📱 Acceso rápido con QR Code
 

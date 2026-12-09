@@ -80,7 +80,7 @@ does not mean the link doesn't exist yet.
 | Stream URL | The Oxidar YouTube channel `@oxidarorg`: the scheduled live shows as "upcoming" before it is linked anywhere |
 | Previous event recording | The same channel; its photos are in `static/images/posts/<slug>-recap/` |
 | Partner logos | `scripts/flyer/assets/partner-*.png` first, then the partner's own site |
-| Quiz URL, Discord channel | Ask the user: they are created per event |
+| Quiz URL | Ask the user: it is created per event |
 | Calendar events | The Oxidar Google Calendar, one event per venue |
 
 When a link is added to the deck, check that the event post (ES and EN) and
@@ -105,8 +105,11 @@ recap post, as the Tandil recap does.
 - **Partner logos sit on a `.logo-pill`.** Most logos are dark artwork, so the
   plate is light; add `.on-dark` for a white-only logo (UNT's is one).
 - **Questions go to Discord** during the event; Telegram stays as the general
-  community channel. Use the channel link the user gives; the old
-  `discord.gg/EMpekX7en` invite is expired.
+  community channel. Link Discord with an invite (`discord.gg/<code>`), not a
+  `discord.com/channels/...` link, which only works for existing members.
+  The site's invite lives in `hugo.toml` (`DiscordInvite`, code only: the
+  theme adds the `https://discord.gg/` prefix); check it is still valid
+  (`curl https://discord.com/api/v10/invites/<code>`) before reusing it.
 - **Dark theme only.** Use `var(--nc-text)`, `--nc-text-muted`,
   `--nc-text-dim` for text; never black. Deck-wide CSS goes in `style.css`,
   because a `<style>` in `slides.md` is scoped to one slide.

@@ -107,4 +107,4 @@ Las grabaciones ya están publicadas en el [canal de YouTube de RustNL](https://
 
 ---
 
-¿Estuviste en RustWeek 2026? ¿Qué charla te pareció la más interesante? Contanos en el [grupo de Telegram](https://t.me/+7PgAQVPclxIzOGQ0) o en nuestro [Discord](https://discord.gg/EMpekX7en). 🦀
+¿Estuviste en RustWeek 2026? ¿Qué charla te pareció la más interesante? Contanos en el [grupo de Telegram](https://t.me/+7PgAQVPclxIzOGQ0) o en nuestro [Discord](https://discord.gg/MQ4auD4gGq). 🦀

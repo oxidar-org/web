@@ -55,7 +55,7 @@ You can explore each component, what it's for and how we'll use it on the kit pa
 
 ## What if I'm not in Bariloche, Santa Fe, or Tucumán?
 
-You can participate too! We'll stream on **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. Questions during the event go to the [Oxidar Discord](https://discord.com/channels/1509311843091353600/1509311844190523636).
+You can participate too! We'll stream on **[YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ)**, and you'll be able to follow the workshop at your own pace with an **emulator** that we'll share, in a self-guided way, with no need to have the hardware. Questions during the event go to the [Oxidar Discord](https://discord.gg/MQ4auD4gGq).
 
 {{< youtube ch8O7Lcj8zQ >}}
 

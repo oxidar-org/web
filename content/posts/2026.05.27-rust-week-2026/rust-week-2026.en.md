@@ -106,4 +106,4 @@ Recordings are already published on the [RustNL YouTube channel](https://www.you
 
 ---
 
-Did you attend RustWeek 2026? Which talk did you find most interesting? Tell us in the [Telegram group](https://t.me/+7PgAQVPclxIzOGQ0) or on our [Discord](https://discord.gg/EMpekX7en). 🦀
+Did you attend RustWeek 2026? Which talk did you find most interesting? Tell us in the [Telegram group](https://t.me/+7PgAQVPclxIzOGQ0) or on our [Discord](https://discord.gg/MQ4auD4gGq). 🦀

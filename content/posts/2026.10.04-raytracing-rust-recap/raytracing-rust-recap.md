@@ -37,7 +37,7 @@ El auditorio se llenó mayormente de estudiantes de la facultad. Gracias a **Jos
 ¿Te interesó la charla o querés seguir aprendiendo sobre Rust? ¡La comunidad **Oxidar** siempre está abierta a nuevos colaboradores!
 
 ### Formas de participar:
-- **Sumate a las discusiones** en [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) o en nuestro [Discord](https://discord.gg/EMpekX7en)
+- **Sumate a las discusiones** en [Telegram](https://t.me/+7PgAQVPclxIzOGQ0) o en nuestro [Discord](https://discord.gg/MQ4auD4gGq)
 - **Explorá los proyectos** en nuestro [GitHub](https://github.com/oxidar-org)
 - **Seguí nuestros eventos** en el [calendario público de Oxidar](https://calendar.google.com/calendar/embed?src=c_ac1102f85b1a406dd0a442876323f149a9c72aa29381a26e2af2c82cabc28661%40group.calendar.google.com&ctz=America%2FArgentina%2FBuenos_Aires) — *nuestras charlas son abiertas, siempre podés sumarte*
 - **¿Querés que la próxima sea en tu facultad o en tu ciudad?** Escribinos a [admin@oxidar.org](mailto:admin@oxidar.org) 🦀
