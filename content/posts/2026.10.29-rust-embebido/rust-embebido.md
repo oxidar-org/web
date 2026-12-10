@@ -3,7 +3,7 @@ date = '2026-10-29T10:00:00-03:00'
 draft = false
 hiddenFromHomePage = false
 title = 'Workshop de Rust Embebido: Bariloche, Santa Fe, Tucumán y online'
-description = "El sábado 12 de diciembre hacemos un workshop de Rust embebido en tres sedes a la vez: Bariloche, en la Universidad Nacional de Río Negro con el equipo de INVAP; Santa Fe, con la Universidad Nacional del Litoral; y Tucumán, en la Universidad Nacional de Tucumán. También se puede seguir online."
+description = "El sábado 12 de diciembre hacemos un workshop de Rust embebido en tres sedes a la vez: Bariloche, con el equipo de INVAP, la Universidad Nacional de Río Negro y la UTN; Santa Fe, con la Universidad Nacional del Litoral; y Tucumán, en la Universidad Nacional de Tucumán. También se puede seguir online."
 tags = ["rust", "embebidos", "no_std", "microcontroladores", "workshop"]
 categories = ["Eventos", "Comunidad"]
 translationKey = "rust-embebido"
@@ -25,7 +25,7 @@ En este workshop vamos a dar los primeros pasos en ese mundo.
 
 Este evento lo hacemos de la mano de tres equipos locales que van a llevar adelante cada sede:
 
-- **Bariloche**: a cargo de un equipo de **INVAP**, en la **Universidad Nacional de Río Negro (UNRN)**, Sede Ingeniería: Anasagasti 1463, San Carlos de Bariloche.
+- **Bariloche**: a cargo de un equipo de **INVAP**, junto con la **Universidad Nacional de Río Negro (UNRN)** y la **Universidad Tecnológica Nacional (UTN)**. Nos encontramos en la UNRN, Sede Ingeniería: Anasagasti 1463, San Carlos de Bariloche.
 - **Santa Fe**: a cargo de la **Universidad Nacional del Litoral**. Edificio a confirmar.
 - **Tucumán**: en la **Universidad Nacional de Tucumán (UNT)**, Facultad de Medicina: Lamadrid 875, San Miguel de Tucumán.
 
@@ -66,7 +66,7 @@ Podés conocer cada componente, para qué sirve y cómo lo vamos a usar en la p�
 
 * **Fecha:** sábado 12 de diciembre de 2026
 * **Horario:** 11:00 a 18:00 hs (Argentina)
-* **Sedes:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, con INVAP), Santa Fe (Universidad Nacional del Litoral) y Tucumán (UNT, Facultad de Medicina, Lamadrid 875)
+* **Sedes:** Bariloche (UNRN Sede Ingeniería, Anasagasti 1463, con INVAP y la UTN), Santa Fe (Universidad Nacional del Litoral) y Tucumán (UNT, Facultad de Medicina, Lamadrid 875)
 * **Online:** [YouTube](https://www.youtube.com/live/ch8O7Lcj8zQ) + emulador autoguiado ([Velxio](https://velxio.dev/))
 * **Requisitos:** traer tu laptop con el toolchain de Rust instalado
 * **Entrada:** libre y gratuita, con inscripción previa
