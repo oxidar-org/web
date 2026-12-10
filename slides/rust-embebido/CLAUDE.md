@@ -75,7 +75,7 @@ node verify-qr.mjs                   # must print the eleven expected URLs
 | 4 | Venimos de Tandil | `full` | Bridge from the Tandil ray tracing talk (medical devices) to today; photo + YouTube QR |
 | 5 | Tres sedes, un mismo día | `full` | Bariloche, Santa Fe, Tucumán, Online |
 | 6 | Preguntas durante el evento | `full` | All questions go to the Oxidar Discord channel; big Discord QR |
-| 7 | Gracias | `default` | INVAP/Fundación INVAP, UNRN, UNL, UNT, each with its logo on a `.logo-pill` (UNT on `.on-dark`: its logo is white only, from unt.edu.ar) |
+| 7 | Gracias | `default` | INVAP/Fundación INVAP, UNRN, UTN, UNL, UNT (five cards, compact padding), each with its logo on a `.logo-pill` (UNT on `.on-dark`: its logo is white only, from unt.edu.ar) |
 | 8 | Sesión de aprendizaje | `section` | Section divider |
 | 9 | Rust sin sistema operativo | `full` | Intro to the learning block; whoever teaches takes over after this |
 | 10 | Manos a la obra | `section` | Section divider |
@@ -133,6 +133,6 @@ frame. Needs the browser binary: `npx playwright install chromium`.
 - Quiz: https://quiz.com/2a3c2aab-e884-4b71-b4e2-1a26f4ffe71c/
 - Stream: https://www.youtube.com/live/ch8O7Lcj8zQ (Oxidar channel, @oxidarorg)
 - Kit: https://invap.github.io/mini-lab/pages/conoce-tu-kit/
-- Sedes: UNRN Sede Ingeniería, Anasagasti 1463, Bariloche (with INVAP) · UNL, Santa Fe ·
+- Sedes: UNRN Sede Ingeniería, Anasagasti 1463, Bariloche (with INVAP and UTN) · UNL, Santa Fe ·
   UNT Facultad de Medicina, Lamadrid 875, Tucumán
 - 11:00–18:00, free, registration per sede on Luma. Online: YouTube + self-guided emulator.

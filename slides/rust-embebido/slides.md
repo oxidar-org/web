@@ -128,7 +128,7 @@ layout: full
 
 <div class="nc-card" style="flex: 1; padding: 1.4rem 1.6rem;">
 <p style="font-size: 1.2rem; font-weight: 700;">Bariloche</p>
-<p style="color: var(--nc-accent); font-size: 0.85rem; margin-bottom: 0.6rem;">UNRN · con INVAP</p>
+<p style="color: var(--nc-accent); font-size: 0.85rem; margin-bottom: 0.6rem;">UNRN + UTN · con INVAP</p>
 <p style="color: var(--nc-text-muted); font-size: 0.85rem;">Sede Ingeniería, Anasagasti 1463</p>
 </div>
 
@@ -199,38 +199,46 @@ layout: default
 
 Esta actividad es posible gracias a 🙏
 
-<div style="display: flex; flex-direction: column; gap: 0.7rem; margin-top: 1.5rem;">
+<div style="display: flex; flex-direction: column; gap: 0.45rem; margin-top: 1rem;">
 
-<div class="nc-card" style="padding: 0.9rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
+<div class="nc-card" style="padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
 <div>
 <p style="font-size: 1.15rem; font-weight: 700;">INVAP y Fundación INVAP</p>
 <p style="color: var(--nc-text-muted);">Por el kit Mini Lab y por llevar adelante la sede Bariloche</p>
 </div>
-<div class="logo-pill"><img src="/images/logos/invap.png" /></div>
+<div style="height: 52px;" class="logo-pill"><img src="/images/logos/invap.png" /></div>
 </div>
 
-<div class="nc-card" style="padding: 0.9rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
+<div class="nc-card" style="padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
 <div>
 <p style="font-size: 1.15rem; font-weight: 700;">Universidad Nacional de Río Negro</p>
 <p style="color: var(--nc-text-muted);">Por abrirnos la Sede Ingeniería en Bariloche</p>
 </div>
-<div class="logo-pill"><img src="/images/logos/unrn.png" /></div>
+<div style="height: 52px;" class="logo-pill"><img src="/images/logos/unrn.png" /></div>
 </div>
 
-<div class="nc-card" style="padding: 0.9rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
+<div class="nc-card" style="padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
+<div>
+<p style="font-size: 1.15rem; font-weight: 700;">Universidad Tecnológica Nacional</p>
+<p style="color: var(--nc-text-muted);">Por sumarse a la sede Bariloche</p>
+</div>
+<div style="height: 52px;" class="logo-pill"><img src="/images/logos/utn.png" /></div>
+</div>
+
+<div class="nc-card" style="padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
 <div>
 <p style="font-size: 1.15rem; font-weight: 700;">Universidad Nacional del Litoral</p>
 <p style="color: var(--nc-text-muted);">Por organizar la sede Santa Fe</p>
 </div>
-<div class="logo-pill"><img src="/images/logos/unl.png" /></div>
+<div style="height: 52px;" class="logo-pill"><img src="/images/logos/unl.png" /></div>
 </div>
 
-<div class="nc-card" style="padding: 0.9rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
+<div class="nc-card" style="padding: 0.5rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem;">
 <div>
 <p style="font-size: 1.15rem; font-weight: 700;">Universidad Nacional de Tucumán</p>
 <p style="color: var(--nc-text-muted);">Por recibirnos en la Facultad de Medicina</p>
 </div>
-<div class="logo-pill on-dark"><img src="/images/logos/unt.png" /></div>
+<div style="height: 52px;" class="logo-pill on-dark"><img src="/images/logos/unt.png" /></div>
 </div>
 
 </div>
