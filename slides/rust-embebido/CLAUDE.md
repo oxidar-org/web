@@ -83,16 +83,13 @@ node verify-qr.mjs                   # must print the eleven expected URLs
 | 12 | ¿Lo seguís online? | `full` | Stream + emulator (pending) + Discord QRs |
 | 13 | Quiz | `section` | Section divider |
 | 14 | Hora del Quiz! | `center` | QR to the live quiz.com game |
-| 15 | Premios del Quiz | `default` | Three NcStatCards |
-| 16 | Sumate a la comunidad | `full` | Calendar + Telegram QRs, talk-proposal callout |
-| 17 | ¡Gracias! | `full` | 5 QRs: oxidar.org, GitHub, Telegram, Discord, LinkedIn |
+| 15 | Sumate a la comunidad | `full` | 6 QRs (oxidar.org, Calendario, GitHub, Telegram, Discord, LinkedIn) + talk-proposal callout |
 
 ## Open Placeholders
 
 - **Emulator** (slide 12): dashed `.qr-pending` box.
   Add each URL to `gen-qr.mjs`, re-run it, and swap the box for an `<img src="/qr/<name>.png">`.
 - **Agenda times** (slide 2) are a draft inside the published 11:00–18:00 window.
-- **Prizes** (slide 15) copied from Tandil (Oxidar t-shirts); confirm per sede.
 - **Kit QR** has no logo: there is no INVAP logo vendored.
 - **Santa Fe building** is still "a confirmar" in the event post.
 

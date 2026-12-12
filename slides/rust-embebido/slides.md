@@ -364,18 +364,6 @@ layout: center
 </div>
 
 ---
-layout: default
----
-
-# Premios del Quiz
-
-<div style="display: flex; justify-content: center; gap: 3rem; margin-top: 4rem;">
-<NcStatCard value="1er lugar" label="Remera de Oxidar" icon="🥇" />
-<NcStatCard value="2do lugar" label="Remera de Oxidar" icon="🥈" />
-<NcStatCard value="3er lugar" label="Remera de Oxidar" icon="🥉" />
-</div>
-
----
 layout: full
 ---
 
@@ -385,35 +373,14 @@ layout: full
 
 <p>Todo lo que hacemos es abierto: charlas, hackathons, proyectos y contenido en español. No hace falta ser experto, solo tener ganas.</p>
 
-<div style="display: flex; justify-content: center; align-items: center; gap: 3rem;">
-<div style="text-align: center;">
-<img src="/qr/calendar.png" style="width: 150px; height: 150px;" />
-<p style="font-size: 0.8rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Calendario de eventos</p>
-</div>
-<div style="text-align: center;">
-<img src="/qr/telegram.png" style="width: 150px; height: 150px;" />
-<p style="font-size: 0.8rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Grupo de Telegram</p>
-</div>
-</div>
-
-<NcCallout type="accent" title="¿Querés dar una charla?">
-Escribinos a admin@oxidar.org. Siempre estamos buscando gente que quiera compartir lo que está construyendo.
-</NcCallout>
-
-</div>
-
----
-layout: full
----
-
-<div style="display: flex; flex-direction: column; justify-content: space-evenly; align-items: center; height: 100%; padding: 2.5rem;">
-
-<h1>¡Gracias!</h1>
-
 <div style="display: flex; justify-content: center; gap: 2.2rem;">
 <div style="text-align: center;">
 <img src="/qr/oxidar.png" style="width: 120px; height: 120px;" />
 <p style="font-size: 0.85rem; color: var(--nc-text-muted); margin-top: 0.5rem;">oxidar.org</p>
+</div>
+<div style="text-align: center;">
+<img src="/qr/calendar.png" style="width: 120px; height: 120px;" />
+<p style="font-size: 0.85rem; color: var(--nc-text-muted); margin-top: 0.5rem;">Calendario</p>
 </div>
 <div style="text-align: center;">
 <img src="/qr/github.png" style="width: 120px; height: 120px;" />
@@ -433,6 +400,8 @@ layout: full
 </div>
 </div>
 
-<p style="color: var(--nc-text-dim);">admin@oxidar.org</p>
+<NcCallout type="accent" title="¿Querés dar una charla?">
+Escribinos a admin@oxidar.org. Siempre estamos buscando gente que quiera compartir lo que está construyendo.
+</NcCallout>
 
 </div>
