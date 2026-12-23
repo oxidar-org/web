@@ -66,7 +66,7 @@ La guía completa para hacer el recorrido a tu ritmo sigue disponible en el siti
 
 Un evento en tres ciudades no se hace solo. Gracias a:
 
-- **INVAP** y **Fundación INVAP**, que organizaron la jornada con nosotros, diseñaron el Mini Lab y su guía, y llevaron adelante la sede de Bariloche.
+- **INVAP** que organizaron la jornada con nosotros, diseñaron el Mini Lab y su guía, y llevaron adelante la sede de Bariloche.
 - La **Universidad Nacional de Río Negro (UNRN)** y la **Universidad Tecnológica Nacional (UTN)**, que nos recibieron en Bariloche.
 - La **Universidad Nacional del Litoral (UNL)**, por la sede de Santa Fe.
 - La **Universidad Nacional de Tucumán (UNT)**, por la sede de Tucumán.
