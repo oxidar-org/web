@@ -11,7 +11,7 @@ translationKey = "rust-embebido-recap"
 
 <img src="/images/posts/rust-embebido-recap/sedes-cierre.jpg" alt="Las tres sedes y Oxidar conectadas en el stream al cierre del workshop: Bariloche, Tucumán y Santa Fe" style="width:100%; margin: 20px auto; display: block;">
 
-**¡Del código al hardware!** El sábado 12 de diciembre, junto a **INVAP** y **Fundación INVAP**, Oxidar se multiplicó: tres ciudades, una comunidad y un mismo objetivo, dar los primeros pasos en Rust embebido aprendiendo con las manos sobre hardware real. Bariloche, Santa Fe y Tucumán programaron al mismo tiempo, conectadas en un mismo stream, y del otro lado de la pantalla se sumó gente de toda Latinoamérica. Fue nuestro primer evento en varias sedes a la vez, y salió mejor de lo que esperábamos: **unas 100 personas en las sedes**, alrededor de 30 en Bariloche, 30 en Santa Fe y 40 en Tucumán, más quienes lo siguieron online.
+**¡Del código al hardware!** El sábado 12 de diciembre, junto a **INVAP**, la Universidad Nacional de Río Negro (UNRN), la Universidad Tecnológica Nacional (UTN), la  Universidad Nacional del Litoral (UNL) y la Universidad Nacional de Tucumán (UNT), Oxidar se multiplicó: tres ciudades, una comunidad y un mismo objetivo, dar los primeros pasos en Rust embebido aprendiendo con las manos sobre hardware real. Bariloche, Santa Fe y Tucumán programaron al mismo tiempo, conectadas en un mismo stream, y del otro lado de la pantalla se sumó gente de toda Latinoamérica. Fue nuestro primer evento en varias sedes a la vez, y salió mejor de lo que esperábamos: **unas 100 personas en las sedes**, alrededor de 30 en Bariloche, 30 en Santa Fe y 40 en Tucumán, más quienes lo siguieron online.
 
 ## Rust sin sistema operativo
 
